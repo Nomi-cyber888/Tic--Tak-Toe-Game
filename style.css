@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #7542E3;
+    text-align: center;
+}
+h1{
+    font-family: sans-serif;
+    color: #304166;
+    padding-top: 30px;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.6);
+    background-color: #BBA5F1;
+    color:#304166;
+    font-size: 2.5rem;
+}
+
+#reset{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #C3C3F8;
+    width: 130px;
+    height: 40px;
+    color:#304166;
+    font-size: 16px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+#new-game{
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #C3C3F8;
+    width: 130px;
+    height: 40px;
+    color:#304166;
+    font-size: 16px;
+    font-weight: bolder;
+}
+.win{
+    padding-top: 10px;
+    color: cornflowerblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+.hide{
+    display: none;
+}
